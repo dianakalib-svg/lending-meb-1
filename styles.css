@@ -141,7 +141,7 @@ h3 {
   position: sticky;
   top: 0;
   z-index: 20;
-  background-color: #ffffff;
+  background-color: rgba(255, 255, 255, 0.95);
   border-bottom: 1px solid #e4e7eb;
   backdrop-filter: blur(6px);
 }
@@ -207,29 +207,48 @@ h3 {
   font-size: 0.95rem;
 }
 
-/* ГЛАВНЫЙ ЭКРАН (HERO) */
+/* ГЛАВНЫЙ ЭКРАН (HERO) с фоном */
 
 .hero {
-  padding: 72px 0 56px;
-  background: linear-gradient(135deg, #f0fdf4 0%, #ffffff 55%, #f9fafb 100%);
+  position: relative;
+  padding: 96px 0 88px;
+  color: #ffffff;
+  background-image: url("./assets/1-118.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.hero__overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    135deg,
+    rgba(15, 23, 42, 0.75),
+    rgba(15, 23, 42, 0.5)
+  );
 }
 
 .hero__content {
-  display: grid;
-  grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
-  gap: 32px;
+  position: relative;
+  display: flex;
   align-items: center;
+  min-height: 320px;
+}
+
+.hero__text {
+  max-width: 560px;
 }
 
 .hero__subtitle {
   margin-top: 12px;
-  color: #52606d;
+  color: #e5e7eb;
 }
 
 .hero__location {
   margin: 8px 0 20px;
   font-size: 0.9rem;
-  color: #6b7280;
+  color: #d1d5db;
 }
 
 .hero__actions {
@@ -243,18 +262,11 @@ h3 {
   margin: 0;
   padding-left: 18px;
   font-size: 0.9rem;
-  color: #52606d;
+  color: #e5e7eb;
 }
 
 .hero__benefits li {
   margin-bottom: 4px;
-}
-
-.hero__image img {
-  width: 100%;
-  border-radius: 16px;
-  object-fit: cover;
-  box-shadow: 0 16px 40px rgba(15, 23, 42, 0.18);
 }
 
 /* QUICK START (мини-квиз) */
@@ -482,12 +494,8 @@ h3 {
     display: none;
   }
 
-  .hero__content {
-    grid-template-columns: minmax(0, 1fr);
-  }
-
-  .hero__image {
-    order: -1;
+  .hero {
+    padding: 80px 0 72px;
   }
 
   .quick-start__grid {
@@ -521,11 +529,11 @@ h3 {
 
 @media (max-width: 640px) {
   .hero {
-    padding-top: 64px;
+    padding: 72px 0 64px;
   }
 
   h1 {
-    font-size: 1.7rem;
+    font-size: 1.6rem;
   }
 
   .quick-start__grid,
