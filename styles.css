@@ -16,7 +16,7 @@ body {
   font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   color: #1f2933;
   background-color: #ffffff;
-  line-height: 1.5;
+  line-height: 1.6;
 }
 
 /* ССЫЛКИ, КНОПКИ */
@@ -69,12 +69,12 @@ h3 {
 }
 
 h1 {
-  font-size: 2.1rem;
+  font-size: 2.3rem;
   line-height: 1.2;
 }
 
 h2 {
-  font-size: 1.6rem;
+  font-size: 1.7rem;
   margin-bottom: 8px;
 }
 
@@ -89,14 +89,14 @@ h3 {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  padding: 10px 20px;
-  border-radius: 6px;
+  padding: 11px 22px;
+  border-radius: 8px;
   border: none;
-  font-size: 0.96rem;
+  font-size: 0.98rem;
   font-weight: 500;
   text-decoration: none;
   transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease,
-    transform 0.1s ease;
+    transform 0.1s ease, box-shadow 0.15s ease;
   cursor: pointer;
 }
 
@@ -108,6 +108,7 @@ h3 {
 .btn-primary:hover {
   background-color: #166534;
   transform: translateY(-1px);
+  box-shadow: 0 8px 18px rgba(21, 128, 61, 0.3);
 }
 
 .btn-secondary {
@@ -224,8 +225,8 @@ h3 {
   inset: 0;
   background: linear-gradient(
     135deg,
-    rgba(15, 23, 42, 0.75),
-    rgba(15, 23, 42, 0.5)
+    rgba(15, 23, 42, 0.7),
+    rgba(15, 23, 42, 0.45)
   );
 }
 
@@ -237,7 +238,7 @@ h3 {
 }
 
 .hero__text {
-  max-width: 560px;
+  max-width: 620px;
 }
 
 .hero__subtitle {
@@ -281,8 +282,8 @@ h3 {
   border-radius: 10px;
   border: 1px solid #d2d6dc;
   background-color: #ffffff;
-  padding: 12px;
-  font-size: 0.92rem;
+  padding: 14px;
+  font-size: 0.95rem;
   text-align: center;
   transition: border-color 0.15s ease, box-shadow 0.15s ease, transform 0.1s ease,
     background-color 0.15s ease;
@@ -306,9 +307,9 @@ h3 {
 .product-card {
   border-radius: 12px;
   border: 1px solid #e4e7eb;
-  padding: 16px;
+  padding: 18px;
   background-color: #ffffff;
-  font-size: 0.92rem;
+  font-size: 0.95rem;
   color: #52606d;
 }
 
@@ -323,9 +324,9 @@ h3 {
 .benefit {
   border-radius: 12px;
   border: 1px solid #e4e7eb;
-  padding: 16px;
+  padding: 18px;
   background-color: #ffffff;
-  font-size: 0.92rem;
+  font-size: 0.95rem;
   color: #52606d;
 }
 
@@ -533,7 +534,15 @@ h3 {
   }
 
   h1 {
-    font-size: 1.6rem;
+    font-size: 1.7rem;
+  }
+
+  .section {
+    padding: 40px 0;
+  }
+
+  .section__subtitle {
+    font-size: 0.94rem;
   }
 
   .quick-start__grid,
